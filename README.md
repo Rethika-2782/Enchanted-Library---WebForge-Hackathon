@@ -6,6 +6,8 @@
 
 🌐 **Live Demo:** https://profound-marzipan-c4c746.netlify.app/
 
+Demo video: https://drive.google.com/file/d/1xmREu43GMx3FJ1-CoUFPVVrQr92kiVHb/view?usp=drivesdk
+
 ---
 
 ## 🚀 Overview
