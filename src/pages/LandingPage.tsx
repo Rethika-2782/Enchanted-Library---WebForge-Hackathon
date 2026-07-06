@@ -15,7 +15,7 @@ export default function LandingPage({ onEnter }: LandingPageProps) {
   const [authMode, setAuthMode] = useState<'login' | 'register'>('login');
   const [formData, setFormData] = useState({
     name: '',
-    email: 'rethikas2782@gmail.com',
+    email: 'abc@gmail.com',
     password: '123456',
     house: 'Wisdom'
   });
